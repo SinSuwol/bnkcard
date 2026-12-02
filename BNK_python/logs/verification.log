@@ -1,0 +1,111 @@
+2025-08-20 09:33:14,339 INFO [RRN] OCR front=82**** len=6 | EXP front=82**** len=6
+2025-08-21 09:50:00,089 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:17:20,197 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:26:23,768 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:26:40,942 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:26:49,414 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:27:00,267 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:27:10,784 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:27:23,761 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 10:42:47,799 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 12:10:41,552 INFO [RRN] OCR front=18**** len=6 | EXP front=90**** len=6
+2025-08-21 12:11:12,002 INFO [RRN] OCR front=91**** len=6 | EXP front=90**** len=6
+2025-08-21 12:19:16,427 INFO [RRN] OCR front=01**** len=6 | EXP front=90**** len=6
+2025-08-21 12:19:31,572 INFO [RRN] OCR front=01**** len=6 | EXP front=90**** len=6
+2025-08-21 12:19:56,714 INFO [RRN] OCR front=01**** len=6 | EXP front=90**** len=6
+2025-08-21 12:21:13,378 INFO [RRN] OCR front=01**** len=6 | EXP front=90**** len=6
+2025-08-21 12:21:33,199 INFO [RRN] OCR front=01**** len=6 | EXP front=90**** len=6
+2025-08-21 14:24:46,770 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:25:13,393 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:25:18,019 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:25:35,025 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:26:02,137 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:26:07,720 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:26:17,036 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:26:29,851 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:26:54,016 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:27:08,788 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:27:22,352 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:28:33,897 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:43:54,643 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:44:21,854 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:44:45,069 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:45:05,098 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:45:19,492 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:45:48,601 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:46:02,896 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:46:20,015 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:46:41,336 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:46:59,999 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:47:20,688 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:47:41,791 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:48:02,572 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 14:48:11,292 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 16:04:46,529 INFO feedback.analyze: feedback_no=1 rating=5 text_len=17
+2025-08-21 16:04:48,359 WARNING OpenAI analyze failed → fallback to rule-based: Error code: 401 - {'error': {'message': 'Incorrect API key provided: BO1N5lhn****************************************************************************************ctUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-08-21 16:07:38,498 INFO feedback.analyze: feedback_no=1 rating=5 text_len=17
+2025-08-21 16:07:38,904 WARNING OpenAI analyze failed → fallback to rule-based: Error code: 401 - {'error': {'message': 'Incorrect API key provided: BO1N5lhn****************************************************************************************ctUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-08-21 16:08:05,149 INFO feedback.analyze: feedback_no=1 rating=5 text_len=17
+2025-08-21 16:08:06,998 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 19:11:09,833 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 19:11:19,858 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-21 19:45:27,060 INFO feedback.analyze: feedback_no=1 rating=5 text_len=7
+2025-08-21 19:45:31,338 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 20:36:46,415 INFO feedback.analyze: feedback_no=2 rating=1 text_len=13
+2025-08-21 20:36:48,663 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 20:37:57,859 INFO feedback.analyze: feedback_no=3 rating=5 text_len=11
+2025-08-21 20:38:00,515 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 20:38:49,501 INFO feedback.analyze: feedback_no=4 rating=1 text_len=15
+2025-08-21 20:38:51,925 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 20:45:45,302 INFO feedback.analyze: feedback_no=5 rating=5 text_len=28
+2025-08-21 20:45:47,033 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-21 20:47:32,907 INFO feedback.analyze: feedback_no=6 rating=5 text_len=43
+2025-08-21 20:47:35,259 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-22 12:47:27,741 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 12:47:46,582 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 12:48:08,408 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 12:48:24,474 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:24:46,403 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:24:55,495 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:38:20,615 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:38:31,633 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:38:51,452 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:39:02,018 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 13:39:15,064 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 14:05:45,652 INFO feedback.analyze: feedback_no=9 rating=5 text_len=7
+2025-08-22 14:05:49,903 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-22 14:11:05,740 INFO feedback.analyze: feedback_no=10 rating=3 text_len=11
+2025-08-22 14:11:07,359 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-22 14:32:50,876 INFO feedback.analyze: feedback_no=11 rating=5 text_len=6
+2025-08-22 14:32:53,119 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-22 14:35:39,925 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 14:35:52,145 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 14:36:09,915 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 14:40:33,534 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 14:56:43,150 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 15:58:23,179 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 15:58:44,367 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 15:58:56,060 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:08:13,388 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:26:50,094 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:37:17,061 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:44:57,112 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:55:34,301 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:55:43,369 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:55:53,931 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:56:03,639 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:56:34,996 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:56:55,254 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:57:06,250 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:57:14,692 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:57:21,439 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 16:58:30,972 INFO feedback.analyze: feedback_no=12 rating=5 text_len=8
+2025-08-22 16:58:34,513 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
+2025-08-22 17:06:11,148 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 17:06:16,029 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 17:06:29,776 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 17:06:50,498 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 17:07:08,614 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 18:46:14,642 INFO [RRN] OCR front=01**** len=6 | EXP front=01**** len=6
+2025-08-22 18:49:46,009 INFO feedback.analyze: feedback_no=13 rating=1 text_len=11
+2025-08-22 18:49:49,055 WARNING OpenAI analyze failed → fallback to rule-based: Expecting value: line 1 column 1 (char 0)
