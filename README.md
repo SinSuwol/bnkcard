@@ -72,9 +72,10 @@ AI 기술을 활용해 신분증 인증, 이미지 검열, 피드백 감정 분�
 
 | 기능 | 설명 |
 |------|------|
-| **YOLOv8 이미지 검열** | 커스텀 카드 이미지 내 부적절(총기, 음란물 등) 콘텐츠 자동 탐지 |
-| **OCR + 얼굴 인식** | 신분증의 주민번호 인식(OCR) + 실시간 얼굴 비교로 본인 확인 |
-| **감정 분석** | 사용자 피드백을 자연어 처리 기반으로 긍정/부정 분류 및 키워드 통계 생성 |
+| **RAG 기반 카드 추천 챗봇** | Hugging Face의 다국어 Sentence Transformers 모델로 질문을 임베딩한다. PyTorch 텐서의 코사인 유사도로 가장 가까운 카드 한 장을 찾고, 해당 카드 정보를 OpenAI API에 전달해 추천 이유를 생성한다. |
+| **YOLOv8 이미지 검열** | FastAPI에서 커스텀 카드 이미지를 받아 Ultralytics YOLO로 무기 객체 탐지 |
+| **OCR + 얼굴 인식** | EasyOCR로 신분증 문자를 읽고, MTCNN으로 얼굴을 검출한 뒤 InceptionResnetV1 얼굴 임베딩의 코사인 유사도로 두 얼굴을 비교 |
+| **감정 분석** | FastAPI에서 리뷰 본문과 평점을 받아 긍정·부정 및 평점과 표현의 불일치를 분석한다. OpenAI API를 사용할 수 없으면 규칙 기반 분석을 적용한다. |
 
 ---
 
@@ -151,6 +152,13 @@ AI 기술을 활용해 신분증 인증, 이미지 검열, 피드백 감정 분�
 ---
 
 ## 12. 디렉토리 구조
+
+| 경로 | 구성 |
+|------|------|
+| [BNKAndroid](BNKAndroid/) | Flutter 모바일 앱 |
+| [BNK_python](BNK_python/) | 챗봇, 리뷰 분석, 이미지 검열 및 본인 인증을 처리하는 Python 서비스 |
+| [BNK_spring](BNK_spring/) | 카드 서비스와 관리자 기능을 제공하는 Spring Boot 서버 |
+
 Spring <br>
 <img width="223" height="397" alt="image" src="https://github.com/user-attachments/assets/16e5b93e-841c-4bd8-9c93-e2694a9b0d6c" />
 
